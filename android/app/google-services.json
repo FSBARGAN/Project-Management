@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "143248872771",
+    "project_id": "swe466-pm",
+    "storage_bucket": "swe466-pm.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:143248872771:android:0af62af55966f5cb630bf6",
+        "android_client_info": {
+          "package_name": "com.example.pm"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDcGxGWJ86-3OE3c6QDZnLOm5VNxe-rpmM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
